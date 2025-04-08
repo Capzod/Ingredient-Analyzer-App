@@ -1,0 +1,24 @@
+[
+    {
+      "id": "1",
+      "ingredient_name": "Glycerin",
+      "function": "Acts as a humectant and moisturizer.",
+      "side_effects": "Generally safe, but may cause mild irritation in sensitive skin.",
+      "skin_type": "Suitable for dry, normal, and sensitive skin types."
+    },
+    {
+      "id": "2",
+      "ingredient_name": "Salicylic Acid",
+      "function": "Helps exfoliate and unclog pores; treats acne.",
+      "side_effects": "May cause dryness or peeling in some users.",
+      "skin_type": "Best for oily and acne-prone skin."
+    },
+    {
+      "id": "3",
+      "ingredient_name": "Phenoxyethanol",
+      "function": "Used as a preservative in skincare products.",
+      "side_effects": "Can cause allergic reactions in rare cases.",
+      "skin_type": "Generally safe for all skin types."
+    }
+  ]
+  

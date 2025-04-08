@@ -1,0 +1,20 @@
+# VSCode config
+.vscode/
+
+# Python
+__pycache__/
+env/
+*.pyc
+
+# Node.js (React)
+react/fyp-app/node_modules/
+react/fyp-app/build/
+react/node_modules
+
+# spaCy model
+FastAPI/NER-Model/model-best/
+FastAPI/NER-Model/model-last/
+
+
+# Env vars
+.env
